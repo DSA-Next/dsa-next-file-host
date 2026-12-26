@@ -10,7 +10,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1212061818,
+  "stored_bytes": 1212062943,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -980,9 +980,12 @@
       "name": "BadgeLogo.scale-100.png",
       "path": "Images/BadgeLogo.scale-100.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/BadgeLogo.scale-100.png",
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
       "size": 1273,
-      "archive_size": 1431
+      "archive_size": 2556,
+      "critical": false
     },
     {
       "name": "BadgeLogo.scale-125.png",
