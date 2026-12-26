@@ -10,7 +10,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1212041430,
+  "stored_bytes": 1212042640,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -793,9 +793,12 @@
       "name": "AppList.targetsize-48_altform-lightunplated.png",
       "path": "Images/AppList.targetsize-48_altform-lightunplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-48_altform-lightunplated.png",
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
       "size": 3554,
-      "archive_size": 3760
+      "archive_size": 4970,
+      "critical": false
     },
     {
       "name": "AppList.targetsize-48_altform-unplated.png",
