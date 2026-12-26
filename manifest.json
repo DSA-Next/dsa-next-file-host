@@ -10,7 +10,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1212099047,
+  "stored_bytes": 1212100149,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -1343,9 +1343,12 @@
       "name": "WideTile.scale-150.png",
       "path": "Images/WideTile.scale-150.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/WideTile.scale-150.png",
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
       "size": 21102,
-      "archive_size": 20680
+      "archive_size": 21782,
+      "critical": false
     },
     {
       "name": "WideTile.scale-200.png",
