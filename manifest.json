@@ -10,7 +10,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922786890,
-  "stored_bytes": 1212028490,
+  "stored_bytes": 1212028507,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -405,7 +405,8 @@
       "product_version": "2407.40000.4.0",
       "compression": "7z",
       "size": 246,
-      "archive_size": 1487
+      "archive_size": 1504,
+      "critical": false
     },
     {
       "name": "ExitFullScreenButton_18X18_PNG.png",
