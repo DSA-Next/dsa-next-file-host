@@ -10,7 +10,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1212060598,
+  "stored_bytes": 1212061818,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -969,9 +969,12 @@
       "name": "AppList.targetsize-96_altform-unplated.png",
       "path": "Images/AppList.targetsize-96_altform-unplated.png",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/Images/AppList.targetsize-96_altform-unplated.png",
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
       "size": 10700,
-      "archive_size": 10898
+      "archive_size": 12118,
+      "critical": false
     },
     {
       "name": "BadgeLogo.scale-100.png",
