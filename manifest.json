@@ -10,7 +10,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922786890,
-  "stored_bytes": 1212028813,
+  "stored_bytes": 1212028830,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -554,7 +554,8 @@
       "product_version": "2407.40000.4.0",
       "compression": "7z",
       "size": 956,
-      "archive_size": 2222
+      "archive_size": 2239,
+      "critical": false
     },
     {
       "name": "AppList.targetsize-20_altform-lightunplated.png",
