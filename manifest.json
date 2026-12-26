@@ -10,7 +10,7 @@
   "destination_path": "/",
   "total_files": 191,
   "total_bytes": 3922784784,
-  "stored_bytes": 1212102362,
+  "stored_bytes": 1212104348,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -123,9 +123,12 @@
       "name": "libEGL.dll",
       "path": "libEGL.dll",
       "url": "https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/libEGL.dll",
+      "version": "1.2",
+      "product_version": "2407.40000.4.0",
       "compression": "7z",
       "size": 210432,
-      "archive_size": 87071
+      "archive_size": 89057,
+      "critical": false
     },
     {
       "name": "libGLESv2.dll",
