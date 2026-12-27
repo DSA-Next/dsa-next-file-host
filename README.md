@@ -1,23 +1,23 @@
 <div align="center">
 
-<img alt="WSA Next by AT Tech Zone - WSA payload file host" src="https://raw.githubusercontent.com/WSA-Next/wsa-next/main/assets/icon.png" width="120">
+<img alt="DSA Next by AT Tech Zone - DSA payload file host" src="https://raw.githubusercontent.com/DSA-Next/wsa-next/main/assets/icon.png" width="120">
 
-# WSA Next File Host by AT Tech Zone (MR CYBER) — Public WSA Payload Repository
+# DSA Next File Host by AT Tech Zone (MR CYBER) — Public DSA Payload Repository
 
 ### Ultra-Compressed Per-File 7z Payload Host with Root-Level Paths, SHA-256 Verification & Git LFS Support
 
 ![Manifest](https://img.shields.io/badge/manifest-1.2-blue?style=for-the-badge)
-![WSA Build](https://img.shields.io/badge/WSA-2407.40000.4.0-green?style=for-the-badge)
+![DSA Build](https://img.shields.io/badge/WSA-2407.40000.4.0-green?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-17-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Architecture-Universal-purple?style=for-the-badge)
 ![Compression](https://img.shields.io/badge/Compression-7z%20Ultra-orange?style=for-the-badge)
 ![Files](https://img.shields.io/badge/Files-192-0078D4?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/WSA-Next/wsa-next?style=for-the-badge&logo=github)
+![Stars](https://img.shields.io/github/stars/DSA-Next/wsa-next?style=for-the-badge&logo=github)
 ![License](https://img.shields.io/badge/License-Source--Available-blue?style=for-the-badge)
 
-**WSA Next File Host** is the public, repository-hosted payload for **[WSA Next](https://github.com/WSA-Next/wsa-next)** created by **AT Tech Zone (MR CYBER)**. It stores every WSA payload file directly in this public repository — each file is individually compressed with ultra 7z compression and renamed back to its original file name and extension. A single **`manifest.json`** maps every original path to its root-level download URL, compressed archive size and SHA-256, and extracted file size and SHA-256, with a top-level `destination_path` that controls where the payload is written relative to `wsanext.exe`. WSA Next uses this manifest to detect missing files, download and verify them sequentially, extract the original files, and continue installation.
+**DSA Next File Host** is the public, repository-hosted payload for **[DSA Next](https://github.com/DSA-Next/wsa-next)** created by **AT Tech Zone (MR CYBER)**. It stores every DSA payload file directly in this public repository — each file is individually compressed with ultra 7z compression and renamed back to its original file name and extension. A single **`manifest.json`** maps every original path to its root-level download URL, compressed archive size and SHA-256, and extracted file size and SHA-256, with a top-level `destination_path` that controls where the payload is written relative to `wsanext.exe`. DSA Next uses this manifest to detect missing files, download and verify them sequentially, extract the original files, and continue installation.
 
-**📥 [Download WSA Next](https://github.com/WSA-Next/wsa-next/releases/latest)** · **📦 [Manifest](https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/manifest.json)** · **🌐 [Official Website](https://wsa-installer-website.vercel.app/)** · **📺 [YouTube: AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone)** · **⭐ [Star this repo](https://github.com/WSA-Next/wsa-next/stargazers)**
+**📥 [Download DSA Next](https://github.com/DSA-Next/wsa-next/releases/latest)** · **📦 [Manifest](https://raw.githubusercontent.com/DSA-Next/wsa-next-file-host/main/manifest.json)** · **🌐 [Official Website](https://wsa-installer-website.vercel.app/)** · **📺 [YouTube: AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone)** · **⭐ [Star this repo](https://github.com/DSA-Next/wsa-next/stargazers)**
 
 </div>
 
@@ -32,7 +32,7 @@
 - [Compression Format](#compression-format)
 - [Manifest Format](#manifest-format)
 - [Field Reference](#field-reference)
-- [How WSA Next Uses This Repository](#how-wsa-next-uses-this-repository)
+- [How DSA Next Uses This Repository](#how-wsa-next-uses-this-repository)
 - [Payload Contents](#payload-contents)
 - [Verification](#verification)
 - [Repository Files](#repository-files)
@@ -45,7 +45,7 @@
 
 ## Introduction
 
-**WSA Next File Host** is the public download host for the **WSA Next** Windows Subsystem for Android installer and management app. Unlike a release-only archive, the payload files live **directly in this repository** with their original relative paths. Top-level files such as `product.vhdx`, `system.vhdx`, and `AppxManifest.xml` are at the repository root, and folders such as `amd64/`, `Tools/`, `WsaClient/`, and `Licenses/` are directly under the root as well.
+**DSA Next File Host** is the public download host for the **DSA Next** Desktop Subsystem for Android installer and management app. Unlike a release-only archive, the payload files live **directly in this repository** with their original relative paths. Top-level files such as `product.vhdx`, `system.vhdx`, and `AppxManifest.xml` are at the repository root, and folders such as `amd64/`, `Tools/`, `WsaClient/`, and `Licenses/` are directly under the root as well.
 
 To keep the repository compact while preserving the original file names and extensions, every payload file is compressed **individually** as a 7z archive and then renamed back to the original filename. The installer downloads the file, verifies the archive hash, extracts it, and verifies the original file hash.
 
@@ -53,20 +53,20 @@ To keep the repository compact while preserving the original file names and exte
 
 | Capability | Description |
 |:-----------|:------------|
-| **Root-Level Payload Hosting** | Stores WSA payload files directly under the repository root — no wrapper folder such as `WSA_2407.40000.4.0_x64/` |
+| **Root-Level Payload Hosting** | Stores DSA payload files directly under the repository root — no wrapper folder such as `WSA_2407.40000.4.0_x64/` |
 | **Per-File Ultra Compression** | Compresses every file separately with 7-Zip LZMA2 ultra mode (`-mx=9`) and renames the archive back to the original extension |
 | **Manifest v1.2** | Publishes `manifest.json` with path, URL, archive size/hash, and original file size/hash for all 192 files |
 | **Destination Path Schema** | Resolves top-level `destination_path` relative to the folder containing `wsanext.exe` — `/` installs beside the exe, `/runtime/wsa/` creates `runtime/wsa/`, and `/engine/` creates `engine/` |
 | **Universal Metadata** | Declares version `1.2`, `Universal` architecture, and stable release channel with Google Support / Android 17 metadata |
 | **Dual SHA-256 Verification** | Verifies the downloaded compressed archive and the extracted original file separately |
 | **Git LFS Support** | Tracks compressed files above GitHub's normal blob limit and exposes the correct media URL in the manifest |
-| **Public Read-Only Access** | Lets WSA Next resolve and download every payload file over HTTPS without a release tag |
-| **Third-Party Scope Clarity** | Keeps original file-host materials under the WSA Next license while preserving upstream terms for WSA payload binaries |
+| **Public Read-Only Access** | Lets DSA Next resolve and download every payload file over HTTPS without a release tag |
+| **Third-Party Scope Clarity** | Keeps original file-host materials under the DSA Next license while preserving upstream terms for DSA payload binaries |
 
 ### Who Is This For?
 
-- **WSA Next Installer Users** who need reliable, resumable WSA payload downloads
-- **WSA Next Contributors** who maintain manifests, compression rules, and payload updates
+- **DSA Next Installer Users** who need reliable, resumable DSA payload downloads
+- **DSA Next Contributors** who maintain manifests, compression rules, and payload updates
 - **Maintainers** who verify downloaded archives and extracted files before installation
 - **Security Reviewers** who audit public payload paths, URLs, hashes, and licensing scope
 
@@ -80,7 +80,7 @@ To keep the repository compact while preserving the original file names and exte
 | Channel | `stable` — Stable Release with Google Support |
 | Android version | `17` |
 | Architecture | `Universal` |
-| Hosted WSA build | `2407.40000.4.0` |
+| Hosted DSA build | `2407.40000.4.0` |
 | Destination path | `/` — payload root is the folder containing `wsanext.exe` |
 | File count | 192 files |
 | Original payload size | 3,938,132,100 bytes (~3.67 GiB) |
@@ -97,7 +97,7 @@ https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/manifest.json
 
 ## Repository Layout
 
-The contents of the WSA root are placed **directly at the repository root**. There is no wrapper folder such as `WSA_2407.40000.4.0_x64/`.
+The contents of the DSA root are placed **directly at the repository root**. There is no wrapper folder such as `WSA_2407.40000.4.0_x64/`.
 
 ```text
 wsa-next-file-host/
@@ -125,7 +125,7 @@ wsa-next-file-host/
 └── ...
 ```
 
-The file paths in the repository match the original relative paths expected by WSA Next:
+The file paths in the repository match the original relative paths expected by DSA Next:
 
 - `manifest.json` → `path: "product.vhdx"` → repository root `product.vhdx`
 - `manifest.json` → `path: "WSACrashUploader/x86/msvcp140.dll"` → `WSACrashUploader/x86/msvcp140.dll`
@@ -137,7 +137,7 @@ There is no `root` field in `manifest.json` because the payload is rooted at the
 
 ## Destination Path Schema
 
-The top-level `destination_path` field tells WSA Next where to write the extracted payload. The leading `/` anchors the path to the **folder that contains `wsanext.exe`** — it is not the drive root and not the current working directory. Missing folders are created recursively.
+The top-level `destination_path` field tells DSA Next where to write the extracted payload. The leading `/` anchors the path to the **folder that contains `wsanext.exe`** — it is not the drive root and not the current working directory. Missing folders are created recursively.
 
 | `destination_path` | Local destination root | Example file (`path: "WsaClient/WsaClient.exe"`) |
 |:-------------------|:-----------------------|:------------------------------------------------|
@@ -173,7 +173,7 @@ Compression settings:
 | Level | Ultra (`-mx=9`) |
 | Layout | One archive per file, renamed back to the original extension |
 
-The downloaded file has the original name and extension, but its bytes are a 7z archive. The WSA Next installer is responsible for detecting and extracting the archive according to the manifest's `compression` field. Files larger than GitHub's normal blob limit after compression are tracked with Git LFS (currently `product.vhdx` and `system.vhdx`, declared in `.gitattributes`); the manifest `url` already points to the correct download endpoint for each file.
+The downloaded file has the original name and extension, but its bytes are a 7z archive. The DSA Next installer is responsible for detecting and extracting the archive according to the manifest's `compression` field. Files larger than GitHub's normal blob limit after compression are tracked with Git LFS (currently `product.vhdx` and `system.vhdx`, declared in `.gitattributes`); the manifest `url` already points to the correct download endpoint for each file.
 
 ---
 
@@ -231,16 +231,16 @@ Illustrative field layout (exact values are in [`manifest.json`](manifest.json))
 | Field | Meaning |
 |:------|:--------|
 | `name` | Original file name. |
-| `path` | Path relative to the repository root, destination root, and WSA root. No version folder prefix is included. |
-| `url` | Full HTTPS download URL used by WSA Next. |
-| `modified_at` | Unix timestamp (seconds) of the signed payload archive modification date. WSA Next compares this with the installed metadata timestamp to decide whether a file update is available. |
+| `path` | Path relative to the repository root, destination root, and DSA root. No version folder prefix is included. |
+| `url` | Full HTTPS download URL used by DSA Next. |
+| `modified_at` | Unix timestamp (seconds) of the signed payload archive modification date. DSA Next compares this with the installed metadata timestamp to decide whether a file update is available. |
 | `compression` | Compression format of the stored bytes. Currently `"7z"` for every file. |
 | `archive_size` | Size in bytes of the stored/downloaded 7z archive. |
 | `archive_sha256` | SHA-256 digest of the stored/downloaded 7z archive. Verify before extracting. |
 | `size` | Size in bytes of the original file after extraction. |
 | `sha256` | SHA-256 digest of the original file after extraction. Verify after extracting. |
 | `signature_algorithm` | Signature algorithm for the entry. Currently `"RSA-SHA256"`. |
-| `signature` | Base64 RSA-SHA256 signature over the canonical entry fields using the WSA Next code-signing certificate. |
+| `signature` | Base64 RSA-SHA256 signature over the canonical entry fields using the DSA Next code-signing certificate. |
 | `destination_path` | Top-level field. Destination folder for all extracted payload files, relative to the folder containing `wsanext.exe`. `/` writes beside the exe, `/runtime/wsa/` creates `runtime/wsa/`, and `/engine/` creates `engine/`. |
 
 Top-level `signing` identifies the signing scheme, algorithm, and SHA-256 fingerprint of the embedded public certificate (`WSA-Next-CodeSign.cer`). No private key or per-file `.meta.json` sidecar is stored in this repository. The canonical signature payload is the newline-separated sequence `scheme`, `destination_path`, `path`, `modified_at`, `compression`, `archive_size`, `archive_sha256`, `size`, and `sha256`; modifying any signed field (including the modification date) without re-signing invalidates the entry.
@@ -249,7 +249,7 @@ Top-level `total_bytes` is the total size of all original files after extraction
 
 ---
 
-## How WSA Next Uses This Repository
+## How DSA Next Uses This Repository
 
 1. Fetch `manifest.json` from the `main` branch.
 2. Read top-level `destination_path` and resolve it against the folder containing `wsanext.exe`; create the destination folders recursively (`/` = beside `wsanext.exe`, `/runtime/wsa/` = `<exe_dir>\runtime\wsa\`, `/engine/` = `<exe_dir>\engine\`).
@@ -266,7 +266,7 @@ No executable script from this repository is run by the installer. The payload i
 
 ## Payload Contents
 
-The repository root mirrors the WSA `WSA_2407.40000.4.0_x64` contents, including:
+The repository root mirrors the DSA `WSA_2407.40000.4.0_x64` contents, including:
 
 - `amd64/`, `Tools/`, `WsaClient/`, `WsaProxy/`, and `WsaService/`
 - `Assets/`, `Fonts/`, `Images/`, `CustomInstall/`, and `Licenses/`
@@ -274,7 +274,7 @@ The repository root mirrors the WSA `WSA_2407.40000.4.0_x64` contents, including
 - `microsoft.system.package.metadata/`
 - Top-level manifest, metadata, and `.vhdx` files including `product.vhdx`, `system.vhdx`, `system_ext.vhdx`, `vendor.vhdx`, `userdata.vhdx`, and `metadata.vhdx`
 
-The WSA files are third-party runtime materials. This repository does not relicense them. See [LICENSING.md](LICENSING.md) and the license files shipped inside the payload.
+The DSA files are third-party runtime materials. This repository does not relicense them. See [LICENSING.md](LICENSING.md) and the license files shipped inside the payload.
 
 ---
 
@@ -314,7 +314,7 @@ If verification fails, delete the partial file, retry from the manifest `url`, a
 | File | Purpose |
 |:-----|:--------|
 | [`manifest.json`](manifest.json) | Machine-readable mapping of every payload path to its repository URL, compressed size/hash, original size/hash, plus the top-level `destination_path` |
-| [`LICENSE.md`](LICENSE.md) | WSA Next Source-Available / Community-Extension License for original WSA Next file-host materials |
+| [`LICENSE.md`](LICENSE.md) | DSA Next Source-Available / Community-Extension License for original DSA Next file-host materials |
 | [`LICENSING.md`](LICENSING.md) | Scope and third-party licensing notice |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contribution, compression, and manifest update workflow |
 | [`SECURITY.md`](SECURITY.md) | Vulnerability reporting and integrity guidance |
@@ -337,20 +337,20 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 
 ## Related Links
 
-- [WSA Next main repository](https://github.com/WSA-Next/wsa-next)
-- [WSA Next releases](https://github.com/WSA-Next/wsa-next/releases)
-- [WSA Next File Host issues](https://github.com/WSA-Next/wsa-next-file-host/issues)
-- [WSA Next File Host discussions](https://github.com/WSA-Next/wsa-next/discussions)
+- [DSA Next main repository](https://github.com/DSA-Next/wsa-next)
+- [DSA Next releases](https://github.com/DSA-Next/wsa-next/releases)
+- [DSA Next File Host issues](https://github.com/DSA-Next/wsa-next-file-host/issues)
+- [DSA Next File Host discussions](https://github.com/DSA-Next/wsa-next/discussions)
 - [AT Tech Zone on YouTube](https://www.youtube.com/@AT_Tech_Zone)
 
 ---
 
 ## License
 
-Original WSA Next file-host documentation and manifest compilation materials owned or controlled by WSA-Next / AT Tech Zone are provided under the [WSA Next License](LICENSE.md). The WSA binaries, images, packages, and other third-party files remain subject to their own licenses and terms; see [LICENSING.md](LICENSING.md).
+Original DSA Next file-host documentation and manifest compilation materials owned or controlled by DSA-Next / AT Tech Zone are provided under the [DSA Next License](LICENSE.md). The DSA binaries, images, packages, and other third-party files remain subject to their own licenses and terms; see [LICENSING.md](LICENSING.md).
 
 ---
 
 ## Support
 
-Need help or want to report a broken manifest entry? See [SUPPORT.md](SUPPORT.md) or open an [issue](https://github.com/WSA-Next/wsa-next-file-host/issues). For security or integrity reports, follow [SECURITY.md](SECURITY.md).
+Need help or want to report a broken manifest entry? See [SUPPORT.md](SUPPORT.md) or open an [issue](https://github.com/DSA-Next/wsa-next-file-host/issues). For security or integrity reports, follow [SECURITY.md](SECURITY.md).
