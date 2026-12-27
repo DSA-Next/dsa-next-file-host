@@ -44,7 +44,7 @@ This separates download integrity from extraction integrity and prevents a trunc
 
 ### Layer 3: Download Verification
 
-WSA Next should resolve `destination_root` from `destination_path`, download each file to a temporary `.part` path, verify `archive_size` and `archive_sha256`, extract the single-file 7z archive to `destination_root + path`, and verify the extracted file against `size` and `sha256`. A failed verification must be treated as a failed download and must not be installed.
+DSA Next should resolve `destination_root` from `destination_path`, download each file to a temporary `.part` path, verify `archive_size` and `archive_sha256`, extract the single-file 7z archive to `destination_root + path`, and verify the extracted file against `size` and `sha256`. A failed verification must be treated as a failed download and must not be installed.
 
 ### Layer 4: Transport and Repository Controls
 
@@ -56,10 +56,10 @@ The payload contains Microsoft, Android, Google, and other third-party binaries.
 
 ## Best Practices for Users
 
-1. **Use the official manifest** - Download from `https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/manifest.json` or through the official WSA Next app.
+1. **Use the official manifest** - Download from `https://raw.githubusercontent.com/WSA-Next/wsa-next-file-host/main/manifest.json` or through the official DSA Next app.
 2. **Use the listed URL** - Use each entry's `url` field; do not guess raw/media URLs, especially for Git LFS files or paths containing `%`.
 3. **Verify both hashes** - Check the downloaded archive hash before extraction and the extracted file hash afterward.
-4. **Keep WSA Next updated** - Use the official [WSA Next releases](https://github.com/WSA-Next/wsa-next/releases).
+4. **Keep DSA Next updated** - Use the official [DSA Next releases](https://github.com/DSA-Next/wsa-next/releases).
 5. **Do not disable verification** - Report a mismatch instead of bypassing it.
 6. **Protect your account** - Do not share tokens or run scripts from unverified mirrors.
 
@@ -70,14 +70,14 @@ This security policy applies to:
 - The `WSA-Next/wsa-next-file-host` repository contents and documentation
 - `manifest.json` and its destination path, path, URL, compression, archive hash, and original hash mapping
 - Payload files stored in the repository or through Git LFS
-- Download guidance consumed by WSA Next
+- Download guidance consumed by DSA Next
 
 It does **not** cover vulnerabilities in third-party software, including:
 
-- Windows Subsystem for Android itself
+- Desktop Subsystem for Android itself
 - Microsoft packages, runtime binaries, `.vhdx` images, or Windows components
 - Google apps, Android, or other bundled third-party components
-- The WSA Next desktop application itself (report those through [WSA-Next/wsa-next security](https://github.com/WSA-Next/wsa-next/security/policy) or its private advisory channel)
+- The DSA Next desktop application itself (report those through [DSA-Next/wsa-next security](https://github.com/DSA-Next/wsa-next/security/policy) or its private advisory channel)
 
 If a third-party component appears to be modified in this repository, or if `manifest.json` points to an unexpected file or hash, that **is** in scope for this repository.
 
