@@ -20,7 +20,10 @@ public key, no thumbprint, no hashes, no signature fields, no algorithm field).
 New uploads also carry an explicit boolean `critical` flag (older 7-field
 footers without it remain valid and default to non-critical). The manifest may
 also carry an optional top-level string `update_message` shown by WSA Next's
-embedded client update dialog (preserved/validated here, not per-file signed):
+embedded client update dialog, plus an optional top-level string `update_duration`
+for the WSA Client snooze duration (bare integer = seconds, `M` = minutes,
+`H` = hours; default 24h when absent/invalid). Both are preserved/validated
+here, not per-file signed:
 
   {
     "name": "system.vhdx",
@@ -704,6 +707,7 @@ def build_manifest(
         "channel",
         "release_name",
         "update_message",
+        "update_duration",
         "android_version",
         "architecture",
         "wsa_build",
@@ -786,6 +790,25 @@ def main(argv: list[str] | None = None) -> int:
         raise RuntimeError("manifest.json must contain a JSON object")
     if "update_message" in manifest and not isinstance(manifest["update_message"], str):
         raise RuntimeError("manifest.json top-level 'update_message' must be a string")
+    if "update_duration" in manifest:
+        duration = manifest["update_duration"]
+        if not isinstance(duration, str):
+            raise RuntimeError(
+                "manifest.json top-level 'update_duration' must be a string "
+                "(bare seconds, M = minutes, H = hours)"
+            )
+        raw_duration = duration.strip()
+        unit = raw_duration[-1:] if raw_duration else ""
+        digits = (
+            raw_duration[:-1]
+            if unit in ("H", "h", "M", "m", "S", "s")
+            else raw_duration
+        )
+        if not digits.isdigit() or int(digits) <= 0:
+            raise RuntimeError(
+                "manifest.json top-level 'update_duration' must be a positive "
+                "duration like '15', '24M' or '24H'"
+            )
 
     destination = str(manifest.get("destination_path") or "/")
     entries, order = parse_manifest_entries(manifest)
