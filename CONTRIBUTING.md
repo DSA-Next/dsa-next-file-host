@@ -1,6 +1,6 @@
-# Contributing to WSA Next File Host
+# Contributing to DSA Next File Host
 
-Thank you for helping keep the WSA Next installer's public payload repository accurate and verifiable. This repository hosts compressed payload files, `manifest.json`, and documentation. Application code, installer logic, and UI changes belong in [WSA-Next/wsa-next](https://github.com/WSA-Next/wsa-next).
+Thank you for helping keep the DSA Next installer's public payload repository accurate and verifiable. This repository hosts compressed payload files, `manifest.json`, and documentation. Application code, installer logic, and UI changes belong in [DSA-Next/wsa-next](https://github.com/DSA-Next/wsa-next).
 
 ## Code of Conduct
 
@@ -12,7 +12,7 @@ For security-sensitive or integrity-related reports, follow [SECURITY.md](SECURI
 
 ### Reporting Payload or Manifest Issues
 
-Before creating an issue, check [existing issues](https://github.com/WSA-Next/wsa-next-file-host/issues) to avoid duplicates.
+Before creating an issue, check [existing issues](https://github.com/DSA-Next/wsa-next-file-host/issues) to avoid duplicates.
 
 When reporting a repository problem, include:
 
@@ -38,7 +38,7 @@ Suggestions for manifest fields, compression metadata, verification, or document
 
 - The problem the change solves
 - The proposed manifest or documentation change
-- Compatibility with WSA Next manifest consumers
+- Compatibility with DSA Next manifest consumers
 - Impact on compression format, file layout, or download URLs
 
 ### Pull Requests
@@ -51,7 +51,7 @@ Suggestions for manifest fields, compression metadata, verification, or document
 6. Push to your fork
 7. Open a Pull Request
 
-Do not replace payload binaries, rewrite published history, or change compression settings without maintainer coordination. Installed copies of WSA Next resolve files by path and verify manifest hashes.
+Do not replace payload binaries, rewrite published history, or change compression settings without maintainer coordination. Installed copies of DSA Next resolve files by path and verify manifest hashes.
 
 ## Repository Structure
 
@@ -75,7 +75,7 @@ wsa-next-file-host/
 └── ...
 ```
 
-There is **no wrapper folder** such as `WSA_2407.40000.4.0_x64/`. The WSA payload root is the repository root, and `manifest.json` has no `root` field.
+There is **no wrapper folder** such as `WSA_2407.40000.4.0_x64/`. The DSA payload root is the repository root, and `manifest.json` has no `root` field.
 
 ## Payload Compression Rules
 
@@ -86,7 +86,7 @@ Payload files are stored individually compressed:
    7z a -t7z -mx=9 <name>.7z <original-file>
    ```
 2. Rename the resulting `.7z` archive back to the original file name and extension.
-3. Keep the original relative path from the WSA root.
+3. Keep the original relative path from the DSA root.
 4. Do not archive multiple payload files into one 7z container.
 5. Do not leave the `.7z` suffix on the stored file name.
 6. Verify the archive with `7z t` before committing.
@@ -141,7 +141,7 @@ Top-level destination field:
 Each `files` item contains:
 
 - `name` - original file name
-- `path` - relative path from repository root (also the destination path inside WSA)
+- `path` - relative path from repository root (also the destination path inside DSA)
 - `url` - full HTTPS URL (raw for normal Git blobs, media URL for Git LFS files)
 - `modified_at` - Unix timestamp (seconds) from the signed payload archive's modification date
 - `compression` - `"7z"`
@@ -218,7 +218,7 @@ Verify a sample of archives with `7z t` and compare extracted hashes against `sh
 
 ## Commit Messages
 
-Follow the style used by the main WSA Next project:
+Follow the style used by the main DSA Next project:
 
 ```text
 <type>(scope): short description
@@ -269,15 +269,15 @@ Common types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`. Keep commits f
 
 ## License
 
-By contributing, you agree that original contributions to this repository are provided under the [WSA Next License](LICENSE.md). Third-party files and materials remain subject to their own licenses; see [LICENSING.md](LICENSING.md). Do not contribute third-party binaries unless you have confirmed the right to redistribute them.
+By contributing, you agree that original contributions to this repository are provided under the [DSA Next License](LICENSE.md). Third-party files and materials remain subject to their own licenses; see [LICENSING.md](LICENSING.md). Do not contribute third-party binaries unless you have confirmed the right to redistribute them.
 
 ## Questions?
 
 If you have questions about contributing:
 
-- Open an [issue](https://github.com/WSA-Next/wsa-next-file-host/issues)
-- Start a [discussion](https://github.com/WSA-Next/wsa-next/discussions) in the main WSA Next repository
-- Contact the maintainers through the [WSA Next repository](https://github.com/WSA-Next/wsa-next)
+- Open an [issue](https://github.com/DSA-Next/wsa-next-file-host/issues)
+- Start a [discussion](https://github.com/DSA-Next/wsa-next/discussions) in the main DSA Next repository
+- Contact the maintainers through the [DSA Next repository](https://github.com/DSA-Next/wsa-next)
 - Follow [AT Tech Zone on YouTube](https://www.youtube.com/@AT_Tech_Zone)
 
-Thank you for helping keep WSA Next downloads reliable and verifiable.
+Thank you for helping keep DSA Next downloads reliable and verifiable.
