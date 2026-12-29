@@ -9,9 +9,9 @@
   "product_version": "1.2.0",
   "base_url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/",
   "destination_path": "/",
-  "total_files": 19,
-  "total_bytes": 3958084,
-  "stored_bytes": 2072560,
+  "total_files": 20,
+  "total_bytes": 3961061,
+  "stored_bytes": 2076774,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -228,6 +228,17 @@
       "compression": "7z",
       "size": 2061,
       "archive_size": 3307,
+      "critical": false
+    },
+    {
+      "name": "magisk.png",
+      "path": "assets/ui_icons/magisk.png",
+      "url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/assets/ui_icons/magisk.png",
+      "version": "1.2.0",
+      "product_version": "1.2.0",
+      "compression": "7z",
+      "size": 2977,
+      "archive_size": 4214,
       "critical": false
     }
   ]
