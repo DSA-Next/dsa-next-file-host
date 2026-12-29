@@ -9,9 +9,9 @@
   "product_version": "1.2.0",
   "base_url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/",
   "destination_path": "/",
-  "total_files": 23,
-  "total_bytes": 3966535,
-  "stored_bytes": 2085985,
+  "total_files": 24,
+  "total_bytes": 3969046,
+  "stored_bytes": 2089745,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -272,6 +272,17 @@
       "compression": "7z",
       "size": 2111,
       "archive_size": 3342,
+      "critical": false
+    },
+    {
+      "name": "star_gold.png",
+      "path": "assets/ui_icons/star_gold.png",
+      "url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/assets/ui_icons/star_gold.png",
+      "version": "1.2.0",
+      "product_version": "1.2.0",
+      "compression": "7z",
+      "size": 2511,
+      "archive_size": 3760,
       "critical": false
     }
   ]
