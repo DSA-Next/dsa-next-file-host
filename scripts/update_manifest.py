@@ -2,7 +2,7 @@
 """Keep manifest.json in sync with file-signed payload containers.
 
 Run by .github/workflows/update-manifest.yml on pushes to main. The private
-signing key is NOT used here: only the public WSA Next code-signing certificate
+signing key is NOT used here: only the public DSA Next code-signing certificate
 (RSA modulus) is embedded below.
 
 Every payload file stored in the repository is a 7z archive with a custom
@@ -19,9 +19,9 @@ Outer metadata JSON contains ONLY basic info + version (no certificate, no
 public key, no thumbprint, no hashes, no signature fields, no algorithm field).
 New uploads also carry an explicit boolean `critical` flag (older 7-field
 footers without it remain valid and default to non-critical). The manifest may
-also carry an optional top-level string `update_message` shown by WSA Next's
+also carry an optional top-level string `update_message` shown by DSA Next's
 embedded client update dialog, plus an optional top-level string `update_duration`
-for the WSA Client snooze duration (bare integer = seconds, `M` = minutes,
+for the DSA Next snooze duration (bare integer = seconds, `M` = minutes,
 `H` = hours; default 24h when absent/invalid). Both are preserved/validated
 here, not per-file signed:
 
@@ -30,7 +30,7 @@ here, not per-file signed:
     "destination_path": "/",
     "path": "system.vhdx",
     "version": "1.2",
-    "product_version": "2407.40000.4.0",
+    "product_version": "1.2.0",
     "compression": "7z",
     "size": 1098907648,
     "critical": false
@@ -81,7 +81,7 @@ LFS_POINTER_PREFIX = b"version https://git-lfs.github.com/spec/v1"
 
 # File-level signed footer magic (new format, verifies with embedded public key).
 WSANXTF2_MAGIC = b"WSANXTF2"
-OUTER_SCHEME = "wsa-next-outer-v1"
+OUTER_SCHEME = "dsa-next-outer-v1"
 SIGNING_MODULUS_HEX = (
     "be9aa4547be1f80e5ecc055336f0940e101bb433388848d5b9c391a52a1a44d1"
     "19c3584b966a0b06cf152aa66bae18b0e1a840fc7c6a8097d00c312d50d2adbb"
@@ -631,7 +631,7 @@ def clean_manifest_entries(entries: dict[str, dict], order: list[str]) -> int:
 
     Only the minimal allowed schema is kept so manifest.json never carries a
     signature schema; file signatures live only in the payload footers and are
-    verified locally with the certificate embedded in WSA Next.
+    verified locally with the certificate embedded in DSA Next.
     """
     cleaned_count = 0
     for rel in order:
@@ -710,7 +710,7 @@ def build_manifest(
         "update_duration",
         "android_version",
         "architecture",
-        "wsa_build",
+        "product_version",
         "base_url",
         "destination_path",
         "total_files",
