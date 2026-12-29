@@ -9,9 +9,9 @@
   "product_version": "1.2.0",
   "base_url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/",
   "destination_path": "/",
-  "total_files": 3,
-  "total_bytes": 2708575,
-  "stored_bytes": 1041430,
+  "total_files": 4,
+  "total_bytes": 2775703,
+  "stored_bytes": 1068972,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -52,6 +52,17 @@
       "compression": "7z",
       "size": 690504,
       "archive_size": 302527,
+      "critical": false
+    },
+    {
+      "name": "Inter-Bold.ttf",
+      "path": "assets/fonts/Inter-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/assets/fonts/Inter-Bold.ttf",
+      "version": "1.2.0",
+      "product_version": "1.2.0",
+      "compression": "7z",
+      "size": 67128,
+      "archive_size": 27542,
       "critical": false
     }
   ]
