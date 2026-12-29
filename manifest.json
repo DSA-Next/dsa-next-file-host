@@ -9,9 +9,9 @@
   "product_version": "1.2.0",
   "base_url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/",
   "destination_path": "/",
-  "total_files": 2,
-  "total_bytes": 2018071,
-  "stored_bytes": 738903,
+  "total_files": 3,
+  "total_bytes": 2708575,
+  "stored_bytes": 1041430,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -41,6 +41,17 @@
       "compression": "7z",
       "size": 1906688,
       "archive_size": 626736,
+      "critical": false
+    },
+    {
+      "name": "7z.exe",
+      "path": "assets/7z.exe",
+      "url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/assets/7z.exe",
+      "version": "1.2.0",
+      "product_version": "1.2.0",
+      "compression": "7z",
+      "size": 690504,
+      "archive_size": 302527,
       "critical": false
     }
   ]
