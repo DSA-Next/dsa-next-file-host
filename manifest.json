@@ -9,9 +9,9 @@
   "product_version": "1.2.0",
   "base_url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/",
   "destination_path": "/",
-  "total_files": 16,
-  "total_bytes": 3951349,
-  "stored_bytes": 2062108,
+  "total_files": 17,
+  "total_bytes": 3954323,
+  "stored_bytes": 2066326,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -195,6 +195,17 @@
       "compression": "7z",
       "size": 2019,
       "archive_size": 3237,
+      "critical": false
+    },
+    {
+      "name": "cpu_chip.png",
+      "path": "assets/ui_icons/cpu_chip.png",
+      "url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/assets/ui_icons/cpu_chip.png",
+      "version": "1.2.0",
+      "product_version": "1.2.0",
+      "compression": "7z",
+      "size": 2974,
+      "archive_size": 4218,
       "critical": false
     }
   ]
