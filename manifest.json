@@ -9,9 +9,9 @@
   "product_version": "1.2.0",
   "base_url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/",
   "destination_path": "/",
-  "total_files": 20,
-  "total_bytes": 3961061,
-  "stored_bytes": 2076774,
+  "total_files": 21,
+  "total_bytes": 3962510,
+  "stored_bytes": 2079477,
   "compression": {
     "format": "7z",
     "method": "LZMA2",
@@ -239,6 +239,17 @@
       "compression": "7z",
       "size": 2977,
       "archive_size": 4214,
+      "critical": false
+    },
+    {
+      "name": "multi_window.png",
+      "path": "assets/ui_icons/multi_window.png",
+      "url": "https://raw.githubusercontent.com/DSA-Next/dsa-next-file-host/main/assets/ui_icons/multi_window.png",
+      "version": "1.2.0",
+      "product_version": "1.2.0",
+      "compression": "7z",
+      "size": 1449,
+      "archive_size": 2703,
       "critical": false
     }
   ]
